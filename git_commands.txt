@@ -1,0 +1,5 @@
+git init -> 
+git status -s ->
+git add . or git add <filename> ->
+git rm --cached <filename> -> 
+git restore <filename> ->
